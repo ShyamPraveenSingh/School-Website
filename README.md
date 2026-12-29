@@ -10,3 +10,5 @@ The main website of the school Pioneer Academy Lalganj. It contains more than 10
 
 Made with HTML, CSS & JAVASCRIPT.<br>
 Other technologies used are Bootstrap4, jQuery, DOM Manipulation, Open Maps, etc.
+
+Want to contribute? Please read [CONTRIBUTING.md](CONTRIBUTING.md).
